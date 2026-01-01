@@ -1,17 +1,29 @@
 # Hi, I'm Conrad! 👋
 
-I'm a 2nd-year IT Diploma student at Triumphant College, passionate about coding and building projects with **C++**, **Java**, and **HTML**. I love contributing to open-source, supporting Chelsea FC, and playing chess.
+I'm a **Information Technology Student** at Triumphant College, passionate about low-level performance, AI integration, and robust software architecture. I bridge the gap between high-level web applications and high-performance C++ systems.
 
-## 🔧 Skills
-- **Languages:** C++, Java, HTML & CSS
-- **Tools:** Git, MySQL, GitHub Actions, VS Code
-- **Interests:** Software development, mobile apps, and AI tools
+## 🚀 What I'm working on
+- 💻 **GPU Programming:** Exploring C++ with OpenVINO and SYCL for AI-model inference.
+- ☕ **Backend:** Building scalable services using **Java 25** and **Spring Boot** on Ubuntu. Not yet out on gihub.
+- 🧪 **Quality:** Applying SQA standards and SDLC methodologies to ensure code reliability.
 
-## 🌟 Projects
-- [Hotel Website](https://github.com/ContradNamiseb/Hotel-website): A responsive website front built with HTML and CSS.
-- [SYCL Info Tool](https://github.com/ContradNamiseb/syclinfo): A C++ SYCL-based utility to list and inspect available SYCL devices, built using the oneAPI toolkit.
+## 🔧 Technical Toolkit
+- **Languages:** C++, Java (Spring Boot), HTML5/CSS3
+- **Computing:** SYCL (oneAPI), OpenVINO, Linear Algebra for Graphics/AI
+- **Tools & DBs:** Git, MySQL, GitHub Actions, VS Code, Linux (Ubuntu)
+- **Methodologies:** Agile, Scrum, Software Quality Assurance (SQA)
 
-## ⚽ Fun Fact
-I write code and cheer for Chelsea FC! Connect with me on [X](https://x.com/conrad_pantwan).
+## 🌟 Featured Projects
+- **[Sky-Namibia Landing Page](https://github.com/ContradNamiseb/Sky-Namibia)** - A professional airline landing page concept, showcasing responsive design and modern web aesthetics.
+- **[SYCL Info Tool](https://github.com/ContradNamiseb/syclinfo)** - A C++ utility to inspect SYCL devices using the Intel oneAPI toolkit.
+- **[Chess Engine Logic](https://github.com/ContradNamiseb)** - C++ implementation of chess move logic and Huffman encoding.
 
-📫 Reach me at: [Mail](mailto:cenamiseb@gmail.com).
+## ⚽ Beyond the Code
+- **Chelsea FC:** Loyal supporter through every win and loss.
+- **Chess:** I enjoy the strategy of a good match—both in the terminal and on the board.
+- **Open Source:** I believe in collaborative learning and contributing to the community.
+
+## 📫 Connect with me
+- **X (Twitter):** [@conrad_pantwan](https://x.com/conrad_pantwan)
+- **Email:** [cenamiseb@gmail.com](mailto:cenamiseb@gmail.com)
+- **Location:** Windhoek, Namibia 🇳🇦
