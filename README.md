@@ -4,7 +4,7 @@ I'm a **Information Technology Student** at Triumphant College, passionate about
 
 ## 🚀 What I'm working on
 - 💻 **GPU Programming:** Exploring C++ with OpenVINO and SYCL for AI-model inference.
-- ☕ **Backend:** Building scalable services using **Java 25** and **Spring Boot** on Ubuntu. Not yet out on gihub.
+- ☕ **Backend:** Building scalable services using **Java 25** and **Spring Boot** on Ubuntu. Not yet out on GitHub.
 - 🧪 **Quality:** Applying SQA standards and SDLC methodologies to ensure code reliability.
 
 ## 🔧 Technical Toolkit
@@ -24,6 +24,6 @@ I'm a **Information Technology Student** at Triumphant College, passionate about
 - **Open Source:** I believe in collaborative learning and contributing to the community.
 
 ## 📫 Connect with me
-- **X (Twitter):** [@conrad_pantwan](https://x.com/conrad_pantwan)
-- **Email:** [cenamiseb@gmail.com](mailto:cenamiseb@gmail.com)
+- [![X (Twitter)](https://img.shields.io/badge/X-%40conrad__pantwan-black?style=flat-square&logo=x&logoColor=white)](https://x.com/conrad_pantwan)
+- [![Email](https://img.shields.io/badge/Email-cenamiseb%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:cenamiseb@gmail.com)
 - **Location:** Windhoek, Namibia 🇳🇦
