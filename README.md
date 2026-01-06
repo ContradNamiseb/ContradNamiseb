@@ -1,16 +1,16 @@
 # Hi, I'm Conrad! 👋
 
-I'm a **Information Technology Student** at Triumphant College, passionate about low-level performance, AI integration, and robust software architecture. I bridge the gap between high-level web applications and high-performance C++ systems.
+I'm an **Information Technology Student** at Triumphant College, passionate about low-level performance, AI integration, and robust software architecture. I bridge the gap between high-level web applications and high-performance C++ systems.
 
 ## 🚀 What I'm working on
 - 💻 **GPU Programming:** Exploring C++ with OpenVINO and SYCL for AI-model inference.
-- ☕ **Backend:** Building scalable services using **Java 25** and **Spring Boot** on Ubuntu. Not yet out on gihub.
+- ☕ **Backend:** Building scalable services using **Java 25** and **Spring Boot** on Ubuntu. Not yet out on GitHub.
 - 🧪 **Quality:** Applying SQA standards and SDLC methodologies to ensure code reliability.
 
 ## 🔧 Technical Toolkit
-- **Languages:** C++, Java (Spring Boot), HTML5/CSS3
+- **Languages:** ![C++](https://img.shields.io/badge/-C++-00599C?logo=c%2B%2B&logoColor=white&style=flat-square) ![Java](https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square) ![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?logo=spring&logoColor=white&style=flat-square) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=flat-square) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=flat-square)
 - **Computing:** SYCL (oneAPI), OpenVINO, Linear Algebra for Graphics/AI
-- **Tools & DBs:** Git, MySQL, GitHub Actions, VS Code, Linux (Ubuntu)
+- **Tools & DBs:** ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat-square) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?logo=github-actions&logoColor=white&style=flat-square) ![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?logo=visual-studio-code&logoColor=white&style=flat-square) ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black&style=flat-square) ![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?logo=ubuntu&logoColor=white&style=flat-square)
 - **Methodologies:** Agile, Scrum, Software Quality Assurance (SQA)
 
 ## 🌟 Featured Projects
