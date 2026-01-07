@@ -8,10 +8,10 @@ I'm a **Information Technology Student** at Triumphant College, passionate about
 - 🧪 **Quality:** Applying SQA standards and SDLC methodologies to ensure code reliability.
 
 ## 🔧 Technical Toolkit
-- **Languages:** C++, Java (Spring Boot), HTML5/CSS3
-- **Computing:** SYCL (oneAPI), OpenVINO, Linear Algebra for Graphics/AI
-- **Tools & DBs:** Git, MySQL, GitHub Actions, VS Code, Linux (Ubuntu)
-- **Methodologies:** Agile, Scrum, Software Quality Assurance (SQA)
+- **Languages:** ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/spring-%236DB33F.svg?style=flat-square&logo=spring&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)
+- **Computing:** ![SYCL (oneAPI)](https://img.shields.io/badge/SYCL%20(oneAPI)-%23E6C024.svg?style=flat-square&logo=intel&logoColor=white) ![OpenVINO](https://img.shields.io/badge/OpenVINO-%2337286E.svg?style=flat-square&logo=intel&logoColor=white) ![Linear Algebra](https://img.shields.io/badge/Linear%20Algebra-%23000000.svg?style=flat-square)
+- **Tools & DBs:** ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white) ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat-square&logo=visual-studio-code&logoColor=white) ![Linux (Ubuntu)](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+- **Methodologies:** ![Agile](https://img.shields.io/badge/Agile-%23E535AB.svg?style=flat-square) ![Scrum](https://img.shields.io/badge/Scrum-%230093D0.svg?style=flat-square) ![SQA](https://img.shields.io/badge/SQA-%232E8B57.svg?style=flat-square)
 
 ## 🌟 Featured Projects
 - **[Sky-Namibia Landing Page](https://github.com/ContradNamiseb/Sky-Namibia)** - A professional airline landing page concept, showcasing responsive design and modern web aesthetics.
