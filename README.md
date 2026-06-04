@@ -35,20 +35,5 @@
     <img src="https://skillicons.dev/icons?i=cpp,cs,java,kotlin,linux,ubuntu,git,github,vscode,mysql,dotnet,godot" />
     <br>
     <img src="https://skillicons.dev/icons?i=spring,html,css,firebase" />
-</div>
-
-<br/>
-<hr/>
-
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
-<div align=center>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ContradNamiseb&count_private=true&theme=radical&border_radius=10" alt="streak stats"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=ContradNamiseb&count_private=true&show_icons=true&theme=radical&rank_icon=github&border_radius=10" alt="readme stats" />
-  <br/>
-  <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ContradNamiseb&hide=HTML,CSS&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="top langs" />
-</div>
-
-<br/><br/>
 
 <hr/>
