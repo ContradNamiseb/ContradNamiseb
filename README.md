@@ -1,29 +1,54 @@
-# Hi, I'm Conrad! 👋
+<h1 align="center">
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Contrad+Namiseb!;" />
+</h1>
 
-I'm a **Information Technology Student** at Triumphant College, passionate about low-level performance, AI integration, and robust software architecture. I bridge the gap between high-level web applications and high-performance C++ systems.
+<h3 align="center">IT Student & Software Developer from Windhoek, Namibia 🇳🇦</h3>
 
-## 🚀 What I'm working on
-- 💻 **GPU Programming:** Exploring C++ with OpenVINO and SYCL for AI-model inference.
-- ☕ **Backend:** Building scalable services using **Java 25** and **Spring Boot** on Ubuntu. Not yet out on gihub.
-- 🧪 **Quality:** Applying SQA standards and SDLC methodologies to ensure code reliability.
+<br/>
 
-## 🔧 Technical Toolkit
-- **Languages:** C++, Java (Spring Boot), HTML5/CSS3
-- **Computing:** SYCL (oneAPI), OpenVINO, Linear Algebra for Graphics/AI
-- **Tools & DBs:** Git, MySQL, GitHub Actions, VS Code, Linux (Ubuntu)
-- **Methodologies:** Agile, Scrum, Software Quality Assurance (SQA)
+<div align="center">
+ 
+ 🔭 I’m currently working as an **Intern at DeNamIT**
+ 
+ 🌱 I’m currently learning **Kotlin Multiplatform (KMP) & Game Engine Architecture (Godot)**
 
-## 🌟 Featured Projects
-- **[Sky-Namibia Landing Page](https://github.com/ContradNamiseb/Sky-Namibia)** - A professional airline landing page concept, showcasing responsive design and modern web aesthetics.
-- **[SYCL Info Tool](https://github.com/ContradNamiseb/syclinfo)** - A C++ utility to inspect SYCL devices using the Intel oneAPI toolkit.
-- **[Chess Engine Logic](https://github.com/ContradNamiseb)** - C++ implementation of chess move logic and Huffman encoding.
+💬 Ask me about **C++, C#, .NET, or contributing to Lc0**
 
-## ⚽ Beyond the Code
-- **Chelsea FC:** Loyal supporter through every win and loss.
-- **Chess:** I enjoy the strategy of a good match—both in the terminal and on the board.
-- **Open Source:** I believe in collaborative learning and contributing to the community.
+⚡ Fun fact: I balance high-level enterprise C# development with low-level open-source chess engine optimization.
 
-## 📫 Connect with me
-- **X (Twitter):** [@conrad_pantwan](https://x.com/conrad_pantwan)
-- **Email:** [cenamiseb@gmail.com](mailto:cenamiseb@gmail.com)
-- **Location:** Windhoek, Namibia 🇳🇦
+ </div>
+ 
+<div align="center"> 
+  <a href="mailto:cenamiseb@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
+  </a>
+  <a href="https://linkedin.com/in/contrad-namiseb" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
+  </a>
+</div>
+
+ <hr/>
+ 
+<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
+<br/>
+<div align="center">
+    <img src="https://skillicons.dev/icons?i=cpp,cs,java,kotlin,linux,ubuntu,git,github,vscode,mysql,dotnet,godot" />
+    <br>
+    <img src="https://skillicons.dev/icons?i=spring,html,css,firebase" />
+</div>
+
+<br/>
+<hr/>
+
+<h2 align="center">⚡ Stats ⚡</h2>
+<br>
+<div align=center>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ContradNamiseb&count_private=true&theme=radical&border_radius=10" alt="streak stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ContradNamiseb&count_private=true&show_icons=true&theme=radical&rank_icon=github&border_radius=10" alt="readme stats" />
+  <br/>
+  <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ContradNamiseb&hide=HTML,CSS&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="top langs" />
+</div>
+
+<br/><br/>
+
+<hr/>
