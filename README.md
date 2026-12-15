@@ -9,7 +9,7 @@ Outside work I contribute C++ fixes to [Leela Chess Zero](https://github.com/Con
 - **Now:** Freelance junior software developer and QA consultant at DeNamIT, open to software roles and internships.
 - **Studying:** Diploma in Information Technology (NQF 6) at Triumphant College, with coursework complete and the fourth year starting in February 2027.
 - **Building:** Agent Memory Bank, AgoraMCP and Context Counter, three MCP tools that give coding agents memory, a shared board and a context meter.
-- **Learning:** Kotlin Multiplatform, game engine architecture with Godot, and the SYCL and DirectML backends for lc0.
+- **Learning:** .NET MAUI first, then Flutter.
 - **Off the clock:** Chelsea FC and chess, which is how I ended up contributing to a chess engine. I speak English, Afrikaans and Damara/Nama.
 
 ## Selected work
@@ -41,7 +41,7 @@ What I reach for, grouped by the job it does. C++ and C# are home; the rest is i
 <img src="https://img.shields.io/badge/Git-0e1730?style=flat-square&logo=git&logoColor=38bdf8" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-0e1730?style=flat-square&logo=github&logoColor=38bdf8" alt="GitHub" /> <img src="https://img.shields.io/badge/GitHub%20Actions-0e1730?style=flat-square&logo=githubactions&logoColor=38bdf8" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/VS%20Code-0e1730?style=flat-square" alt="VS Code" /> <img src="https://img.shields.io/badge/Postman-0e1730?style=flat-square&logo=postman&logoColor=38bdf8" alt="Postman" /> <img src="https://img.shields.io/badge/Jira-0e1730?style=flat-square&logo=jira&logoColor=38bdf8" alt="Jira" /> <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-0e1730?style=flat-square" alt="Agile / Scrum" /> <img src="https://img.shields.io/badge/ISTQB-0e1730?style=flat-square" alt="ISTQB" />
 
 **Learning next**
-<img src="https://img.shields.io/badge/Kotlin%20Multiplatform-0e1730?style=flat-square&logo=kotlin&logoColor=38bdf8" alt="Kotlin Multiplatform" /> <img src="https://img.shields.io/badge/Godot-0e1730?style=flat-square&logo=godotengine&logoColor=38bdf8" alt="Godot" />
+<img src="https://img.shields.io/badge/.NET%20MAUI-0e1730?style=flat-square&logo=dotnet&logoColor=38bdf8" alt=".NET MAUI" /> <img src="https://img.shields.io/badge/Flutter-0e1730?style=flat-square&logo=flutter&logoColor=38bdf8" alt="Flutter" />
 
 ## GitHub in numbers
 
